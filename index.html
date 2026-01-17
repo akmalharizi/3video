@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<title>Loading TikTok...</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+// 3 TikTok video dari seller HOME
+var links = [
+  "https://vt.tiktok.com/ZSaJr7RBm/",
+  "https://vt.tiktok.com/ZSaJhHwyF/",
+  "https://vt.tiktok.com/ZSaJhAdtg/"
+];
+
+// Pilih link secara rawak
+var randomLink = links[Math.floor(Math.random() * links.length)];
+
+// Redirect selepas 1.5 saat
+setTimeout(function(){
+  window.location.href = randomLink;
+}, 1500);
+</script>
+</head>
+<body>
+<p style="text-align:center; margin-top:50px; font-size:18px;">Sila tunggu, sedang membuka TikTok...</p>
+</body>
+</html>
